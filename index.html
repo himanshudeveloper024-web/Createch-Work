@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Createch Work - Innovative Digital & Tech Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo" onclick="navigateTo('home'); return false;">Createch Work</a>
+            
+            <ul id="navMenu">
+                <li><a href="#" class="nav-link active" data-page="home" onclick="navigateTo('home'); return false;">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="services" onclick="navigateTo('services'); return false;">Services</a></li>
+                <li><a href="#" class="nav-link" data-page="workspace" onclick="navigateTo('workspace'); return false;">Technology</a></li>
+                <li><a href="#" class="nav-link" data-page="about" onclick="navigateTo('about'); return false;">About</a></li>
+                <li><a href="#" class="nav-link" data-page="contact" onclick="navigateTo('contact'); return false;">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <button class="cta-btn" onclick="openWhatsApp();">WhatsApp</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#" class="mobile-nav-link" data-page="home" onclick="navigateTo('home'); closeMobileMenu(); return false;">Home</a>
+            <a href="#" class="mobile-nav-link" data-page="services" onclick="navigateTo('services'); closeMobileMenu(); return false;">Services</a>
+            <a href="#" class="mobile-nav-link" data-page="workspace" onclick="navigateTo('workspace'); closeMobileMenu(); return false;">Technology</a>
+            <a href="#" class="mobile-nav-link" data-page="about" onclick="navigateTo('about'); closeMobileMenu(); return false;">About</a>
+            <a href="#" class="mobile-nav-link" data-page="contact" onclick="navigateTo('contact'); closeMobileMenu(); return false;">Contact</a>
+            <hr style="border: none; border-top: 1px solid var(--glass-border); margin: 1rem 0;">
+            <a href="#" onclick="openWhatsApp(); closeMobileMenu(); return false;" style="color: var(--neon-cyan); font-weight: 600; padding: 0.8rem 1rem; border-radius: 8px; display: block;">WhatsApp Chat</a>
+        </div>
+    </nav>
+
+    <!-- PAGE WRAPPER -->
+    <div class="page-wrapper">
+        <!-- HOME PAGE -->
+        <div id="home" class="page active">
+            <!-- HERO SECTION -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Innovative Digital & Tech Solutions</h1>
+                    <p>Transform your business with cutting-edge web design, development, and comprehensive tech services. We bring your vision to life with creativity and expertise.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="navigateTo('contact');">Get Started</button>
+                        <button class="btn btn-secondary" onclick="openWhatsApp();">Contact on WhatsApp</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SERVICE HIGHLIGHTS -->
+            <section class="service-highlights">
+                <div class="container">
+                    <h2 class="section-title">Our Services</h2>
+                    <div class="highlights-grid">
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-globe"></i></div>
+                            <h3>Website Designing</h3>
+                            <p>Beautiful, modern designs that capture your brand essence and engage visitors.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-code"></i></div>
+                            <h3>Web Development</h3>
+                            <p>Robust, scalable web applications built with latest technologies and best practices.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-pencil-ruler"></i></div>
+                            <h3>Logo Designing</h3>
+                            <p>Memorable logos that represent your brand identity and stand out in the market.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-magnifying-glass"></i></div>
+                            <h3>SEO Services</h3>
+                            <p>Search engine optimization to improve visibility, rankings, and organic traffic.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-bullhorn"></i></div>
+                            <h3>Ads Management</h3>
+                            <p>Targeted ad campaigns for Google, Meta, and digital platforms that drive leads.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-id-card"></i></div>
+                            <h3>Business Memberships</h3>
+                            <p>Monthly website, maintenance, SEO, ads, and growth plans for steady business support.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-network-wired"></i></div>
+                            <h3>Network Installation</h3>
+                            <p>Professional network setup and installation for seamless connectivity and security.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-video"></i></div>
+                            <h3>CCTV Surveillance</h3>
+                            <p>Advanced surveillance solutions for enhanced security and peace of mind.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-film"></i></div>
+                            <h3>Video Editing & Content</h3>
+                            <p>Professional video editing and content creation that tells your story effectively.</p>
+                        </div>
+                    </div>
+
+                    <!-- COMPANY INTRO -->
+                    <div class="company-intro">
+                        <h2>About Createch Work</h2>
+                        <p>Createch Work is a dynamic digital and tech solutions company dedicated to transforming businesses through innovation. With a team of skilled professionals, we deliver comprehensive services spanning web design, development, monthly memberships, branding, SEO, ads management, networking, and multimedia solutions. Our commitment is to provide exceptional value and drive growth for our clients.</p>
+                        <p>We believe in the power of technology to transform ideas into reality, and we're passionate about helping businesses thrive in the digital landscape.</p>
+                    </div>
+
+                    <!-- WHY CHOOSE US -->
+                    <div class="why-choose-us">
+                        <h2>Why Choose Createch Work?</h2>
+                        <div class="why-grid">
+                            <div class="why-item">
+                                <h3><i class="fas fa-star"></i> Expert Team</h3>
+                                <p>Our team comprises skilled professionals with years of experience in diverse tech domains.</p>
+                            </div>
+                            <div class="why-item">
+                                <h3><i class="fas fa-rocket"></i> Innovation First</h3>
+                                <p>We stay ahead of technological trends to deliver cutting-edge solutions for your business.</p>
+                            </div>
+                            <div class="why-item">
+                                <h3><i class="fas fa-handshake"></i> Client Focused</h3>
+                                <p>Your success is our success. We work closely with you to understand and exceed your goals.</p>
+                            </div>
+                            <div class="why-item">
+                                <h3><i class="fas fa-shield-alt"></i> Quality Assured</h3>
+                                <p>We maintain high standards in every project to ensure excellent results and client satisfaction.</p>
+                            </div>
+                            <div class="why-item">
+                                <h3><i class="fas fa-clock"></i> Timely Delivery</h3>
+                                <p>We respect deadlines and deliver projects on time without compromising quality.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TESTIMONIALS                    <div class="testimonials">
+                        <h2>Client Testimonials</h2>
+                        <div class="testimonials-grid">
+                            <div class="testimonial-card">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Createch Work transformed our online presence completely. The team was professional, creative, and delivered beyond our expectations. Highly recommended!"</p>
+                                <p class="testimonial-author">- Rajesh Kumar, Tech Startup Founder</p>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Working with Createch Work was an absolute pleasure. They understood our vision and executed it flawlessly. Excellent service and support!"</p>
+                                <p class="testimonial-author">- Priya Sharma, Business Owner</p>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"The network setup and security solutions provided were top-notch. The team's expertise and attention to detail impressed us greatly."</p>
+                                <p class="testimonial-author">- Arjun Patel, IT Manager</p>
+                            </div>
+                        </div>
+                    </div>
+ -->
+
+                    <!-- CTA SECTION -->
+                    <div class="cta-section">
+                        <h2>Ready to Transform Your Business?</h2>
+                        <p>Let's work together to bring your digital vision to life. Get in touch with us today!</p>
+                        <div class="cta-buttons">
+                            <button class="btn btn-primary" onclick="navigateTo('contact');">Contact Us</button>
+                            <button class="btn btn-secondary" onclick="openWhatsApp();">Chat on WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- SERVICES PAGE -->
+        <div id="services" class="page">
+            <section class="services">
+                <div class="container">
+                    <h1 class="page-title">Our Services</h1>
+                    <p class="page-subtitle">Comprehensive digital and tech solutions tailored to your business needs</p>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                                <h3>Website Designing</h3>
+                                <p>Create stunning, user-friendly websites that reflect your brand identity. Our designs are modern, responsive, and optimized for conversions.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;4,999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('Website Designing'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                                <h3>Web Development</h3>
+                                <p>Build powerful, scalable web applications with clean code and best practices. From frontend to backend, we deliver exceptional solutions.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;6,999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('Web Development'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+                                <h3>Logo Designing</h3>
+                                <p>Craft unique, memorable logos that become the face of your brand. Our designs are creative, versatile, and timeless.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;1,499</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('Logo Designing'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                                <h3>Data Analytics & Visualization</h3>
+                                <p>Transform raw business data into clear dashboards, reports, and visual insights. We help you track performance, spot trends, and make smarter decisions.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;2,999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('Data Analytics & Visualization'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-magnifying-glass"></i></div>
+                                <h3>SEO Services</h3>
+                                <p>Improve your search visibility with keyword research, on-page SEO, technical optimization, local SEO, and content guidance designed to bring more organic visitors.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;2,999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('SEO Services'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                                <h3>Ads Management</h3>
+                                <p>Launch and manage targeted ad campaigns across Google, Meta, and other digital platforms with clear tracking, creative setup, and performance optimization.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;3,999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('Ads Management'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+                                <h3>CCTV Surveillance</h3>
+                                <p>Advanced surveillance systems for comprehensive security monitoring. We install and maintain state-of-the-art CCTV solutions for protection and peace of mind.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;6,999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('CCTV Surveillance'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-card-content">
+                                <div class="service-icon"><i class="fas fa-video"></i></div>
+                                <h3>Video Editing & Content</h3>
+                                <p>Professional video editing and creative content creation that engages your audience. From concept to final delivery, we bring your stories to life.</p>
+                                <div class="service-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;999</strong>
+                                </div>
+                                <div class="service-actions">
+                                    <a href="#" class="service-link" onclick="navigateTo('contact'); return false;">Learn More <i class="fas fa-arrow-right"></i></a>
+                                    <a href="#" class="quote-link" onclick="openWhatsApp('Video Editing & Content'); return false;"><i class="fab fa-whatsapp"></i> Get Quote</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MEMBERSHIP SECTION -->
+                    <div id="memberships" class="membership-section">
+                        <div class="membership-header">
+                            <span class="membership-badge">Monthly Support Plans</span>
+                            <h2>Memberships</h2>
+                            <p>Choose a monthly plan for website development, maintenance, SEO, ads management, and complete business enhancement support.</p>
+                        </div>
+
+                        <div class="membership-grid">
+                            <div class="membership-card">
+                                <div class="membership-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                                <h3>Website Maintenance</h3>
+                                <p class="membership-desc">For businesses that already have a website and need reliable updates, backups, and care.</p>
+                                <div class="membership-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;3,999/mo</strong>
+                                </div>
+                                <ul class="membership-features">
+                                    <li><i class="fas fa-check"></i> Monthly content updates</li>
+                                    <li><i class="fas fa-check"></i> Bug fixes and speed checks</li>
+                                    <li><i class="fas fa-check"></i> Backup and basic security review</li>
+                                    <li><i class="fas fa-check"></i> WhatsApp support</li>
+                                </ul>
+                                <a href="#" class="quote-link" onclick="openWhatsApp('Website Maintenance Membership'); return false;"><i class="fab fa-whatsapp"></i> Join Plan</a>
+                            </div>
+
+                            <div class="membership-card featured">
+                                <div class="membership-tag">Popular</div>
+                                <div class="membership-icon"><i class="fas fa-code"></i></div>
+                                <h3>Website Development</h3>
+                                <p class="membership-desc">For new or growing businesses that need website development with ongoing maintenance.</p>
+                                <div class="membership-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;9,999/mo</strong>
+                                </div>
+                                <ul class="membership-features">
+                                    <li><i class="fas fa-check"></i> Website design and development</li>
+                                    <li><i class="fas fa-check"></i> Landing pages and feature updates</li>
+                                    <li><i class="fas fa-check"></i> Maintenance and performance checks</li>
+                                    <li><i class="fas fa-check"></i> Basic SEO setup</li>
+                                </ul>
+                                <a href="#" class="quote-link" onclick="openWhatsApp('Website Development Membership'); return false;"><i class="fab fa-whatsapp"></i> Join Plan</a>
+                            </div>
+
+                            <div class="membership-card">
+                                <div class="membership-icon"><i class="fas fa-chart-simple"></i></div>
+                                <h3>SEO & Ads Growth</h3>
+                                <p class="membership-desc">For businesses that want better search visibility and managed ad campaigns.</p>
+                                <div class="membership-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;9,999/mo</strong>
+                                </div>
+                                <ul class="membership-features">
+                                    <li><i class="fas fa-check"></i> Keyword and competitor research</li>
+                                    <li><i class="fas fa-check"></i> On-page SEO improvements</li>
+                                    <li><i class="fas fa-check"></i> Google or Meta ads management</li>
+                                    <li><i class="fas fa-check"></i> Monthly performance report</li>
+                                </ul>
+                                <a href="#" class="quote-link" onclick="openWhatsApp('SEO & Ads Growth Membership'); return false;"><i class="fab fa-whatsapp"></i> Join Plan</a>
+                            </div>
+
+                            <div class="membership-card">
+                                <div class="membership-icon"><i class="fas fa-rocket"></i></div>
+                                <h3>Business Enhancement</h3>
+                                <p class="membership-desc">A complete growth plan for website improvements, SEO, ads, content, and digital strategy.</p>
+                                <div class="membership-price">
+                                    <span>Starting from</span>
+                                    <strong>&#8377;14,999/mo</strong>
+                                </div>
+                                <ul class="membership-features">
+                                    <li><i class="fas fa-check"></i> Website maintenance and updates</li>
+                                    <li><i class="fas fa-check"></i> SEO and ads optimization</li>
+                                    <li><i class="fas fa-check"></i> Creative content guidance</li>
+                                    <li><i class="fas fa-check"></i> Growth consultation and reporting</li>
+                                </ul>
+                                <a href="#" class="quote-link" onclick="openWhatsApp('Business Enhancement Membership'); return false;"><i class="fab fa-whatsapp"></i> Join Plan</a>
+                            </div>
+                        </div>
+
+                        <p class="membership-note">Ad platform budget, hosting, domain, and paid tools are billed separately when required.</p>
+                    </div>
+
+                    <!-- CTA SECTION -->
+                    <div class="cta-section" style="margin-top: 4rem;">
+                        <h2>Ready to Get Started?</h2>
+                        <p>Let us help you with your project. Contact us today for a free consultation!</p>
+                        <div class="cta-buttons">
+                            <button class="btn btn-primary" onclick="navigateTo('contact');">Contact Us</button>
+                            <button class="btn btn-secondary" onclick="openWhatsApp();">Chat on WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- WORKSPACE / TECHNOLOGY PAGE -->
+        <div id="workspace" class="page">
+            <section class="workspace">
+                <div class="container">
+                    <h1 class="page-title">Our Technology Stack</h1>
+                    <p class="page-subtitle">We work with industry-leading tools and technologies</p>
+
+                    <!-- CCTV BRANDS -->
+                    <div class="tech-category">
+                        <h2 class="category-title"><i class="fas fa-cctv"></i> CCTV & Security Brands</h2>
+                        <div class="tech-grid">
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-shield-alt"></i></div>
+                                <div class="tech-name">CP Plus</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-video"></i></div>
+                                <div class="tech-name">Hikvision</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-camera"></i></div>
+                                <div class="tech-name">TP-Link</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEVELOPMENT STACK -->
+                    <div class="tech-category">
+                        <h2 class="category-title"><i class="fas fa-code"></i> Development Stack</h2>
+                        <div class="tech-grid">
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fab fa-html5"></i></div>
+                                <div class="tech-name">HTML5</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fab fa-css3-alt"></i></div>
+                                <div class="tech-name">CSS3</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fab fa-js-square"></i></div>
+                                <div class="tech-name">JavaScript</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fab fa-node-js"></i></div>
+                                <div class="tech-name">Node.js</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-leaf"></i></div>
+                                <div class="tech-name">MongoDB</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fab fa-react"></i></div>
+                                <div class="tech-name">React</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DESIGN & EDITING TOOLS -->
+                    <div class="tech-category">
+                        <h2 class="category-title"><i class="fas fa-palette"></i> Design & Editing Tools</h2>
+                        <div class="tech-grid">
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fab fa-figma"></i></div>
+                                <div class="tech-name">Canva</div>
+                            </div>
+                            <div class="tech-badge">
+                            <div class="tech-icon">
+                           <i class="fas fa-image"></i>
+                            </div>
+                               <div class="tech-name">Photoshop</div>
+                                </div>
+
+                            <div class="tech-badge">
+                          <div class="tech-icon">
+                             <i class="fas fa-video"></i>
+                             </div>
+                              <div class="tech-name">Premiere Pro</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-film"></i></div>
+                                <div class="tech-name">After Effects</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-pen"></i></div>
+                                <div class="tech-name">Illustrator</div>
+                            </div>
+                            <div class="tech-badge">
+                                <div class="tech-icon"><i class="fas fa-cube"></i></div>
+                                <div class="tech-name">Blender</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ABOUT PAGE -->
+        <div id="about" class="page">
+            <section class="about">
+                <div class="container">
+                    <div class="about-hero">
+                        <h1>About Createch Work</h1>
+                        <p>Transforming businesses through innovative digital solutions and cutting-edge technology</p>
+                    </div>
+
+                    <div class="about-section">
+                        <h2>Company Introduction</h2>
+                        <p>Createch Work is a forward-thinking digital and technology solutions company established with a vision to empower businesses in the digital age. We specialize in creating comprehensive digital experiences, from web design and development to monthly memberships, SEO, ads management, advanced tech installations, and multimedia content creation.</p>
+                        <p>Our diverse portfolio includes website designing, web development, maintenance memberships, logo design, SEO services, ads management, network installation, CCTV surveillance systems, and professional video editing services. We work with businesses of all sizes, from startups to established enterprises.</p>
+                    </div>
+
+                    <div class="about-section">
+                        <h2>About the Owner</h2>
+                        <p><strong>Himanshu Prajapati</strong> is the owner of Createch Work, leading the company with a focus on practical technology, creative design, and dependable client support.</p>
+                        <p>With a passion for web development, digital branding, network solutions, CCTV installation, and content creation, Himanshu works to help businesses build a stronger digital presence and use technology with confidence.</p>
+                    </div>
+
+                    <div class="about-section">
+                        <h2>Mission & Vision</h2>
+                        <p><strong>Mission:</strong> To deliver innovative, high-quality digital and tech solutions that transform businesses and drive sustainable growth. We aim to be the trusted partner for organizations seeking to harness the power of technology.</p>
+                        <p><strong>Vision:</strong> To be a leading digital solutions provider recognized for our creativity, expertise, and commitment to client success. We envision a future where technology enables every business to reach its full potential.</p>
+                    </div>
+
+                    <div class="about-section">
+                        <h2>Our Expertise</h2>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <h3>Web Design</h3>
+                                <p>Modern, responsive designs that engage users and convert visitors.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>Web Development</h3>
+                                <p>Scalable applications built with best practices and clean code.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>UI/UX Design</h3>
+                                <p>User-centered design approach for intuitive interfaces.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>Branding</h3>
+                                <p>Comprehensive branding solutions including logo and identity design.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>Network Solutions</h3>
+                                <p>Professional network setup and security implementation.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>CCTV Systems</h3>
+                                <p>Advanced surveillance and security solutions installation.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>Video Production</h3>
+                                <p>Professional video editing and content creation services.</p>
+                            </div>
+                            <div class="skill-item">
+                                <h3>Digital Marketing</h3>
+                                <p>SEO and paid ads strategies to enhance online presence, reach, and leads.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- CONTACT PAGE -->
+        <div id="contact" class="page">
+            <section class="contact">
+                <div class="container">
+                    <div class="contact-hero">
+                        <h1>Get In Touch</h1>
+                        <p>Have a project in mind? Let's talk about how we can help transform your vision.</p>
+                    </div>
+
+                    <div class="contact-content">
+                        <!-- CONTACT INFO -->
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-user-tie"></i></div>
+                                <div class="info-label">Owner</div>
+                                <div class="info-value">Himanshu Prajapati</div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="info-label">Address</div>
+                                <div class="info-value">Dehradun, Uttarakhand, India</div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="info-label">Phone</div>
+                                <div class="info-value"><a href="tel:+917310536621">+91 73105 36621</a></div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="info-label">Email</div>
+                                <div class="info-value"><a href="mailto:himanshu.developer024@gmail.com">himanshu.developer024@gmail.com</a></div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                                <div class="info-label">WhatsApp</div>
+                                <div class="info-value"><a href="https://wa.me/917310536621" target="_blank">Chat With Us</a></div>
+                            </div>
+                        </div>
+
+                        <!-- CONTACT FORM -->
+                        <div class="contact-form">
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone Number (Optional)</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" required></textarea>
+                                </div>
+
+                                <button type="submit" class="form-btn">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+<!-- PRIVACY POLICY PAGE -->
+<div id="privacy" class="page">
+
+    <section class="privacy-policy">
+
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="policy-header">
+
+                <span class="policy-badge">
+                    Legal & Privacy
+                </span>
+
+                <h1 class="policy-title">
+                    Privacy Policy
+                </h1>
+
+                <p class="policy-description">
+                    Createch Work is committed to protecting the privacy,
+                    confidentiality, and security of client and visitor
+                    information. This Privacy Policy outlines how we collect,
+                    use, store, and safeguard information when you interact
+                    with our website, services, and digital platforms.
+                </p>
+
+                <div class="policy-meta">
+                    <span>Effective Date: May 2026</span>
+                    <span>Createch Work</span>
+                </div>
+
+            </div>
+
+            <!-- POLICY CONTENT -->
+            <div class="policy-wrapper">
+
+                <div class="policy-block">
+                    <h3>1. Information Collection</h3>
+                    <p>
+                        We may collect personal and business-related information
+                        including your full name, contact details, company name,
+                        project requirements, communication records, and other
+                        information voluntarily submitted through inquiry forms,
+                        consultations, or service interactions.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>2. Use of Information</h3>
+
+                    <p>
+                        Information collected by Createch Work is used solely for
+                        legitimate business purposes including client communication,
+                        project management, technical support, service delivery,
+                        business operations, and improvement of our digital
+                        solutions and customer experience.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>3. Confidentiality & Client Data</h3>
+                    <p>
+                        We recognize the importance of protecting confidential
+                        client information. Createch Work does not sell, rent,
+                        trade, or disclose sensitive client data to unauthorized
+                        third parties. All reasonable measures are taken to
+                        maintain confidentiality during and after project
+                        engagement.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>4. Data Security</h3>
+                    <p>
+                        Appropriate administrative, technical, and operational
+                        safeguards are implemented to protect information against
+                        unauthorized access, misuse, alteration, disclosure,
+                        or destruction. While we strive to maintain secure systems,
+                        no method of digital transmission or storage can be
+                        guaranteed as completely secure.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>5. Third-Party Services & Integrations</h3>
+                    <p>
+                        Our services may involve third-party platforms including
+                        hosting providers, payment gateways, analytics tools,
+                        APIs, cloud infrastructure, or communication systems.
+                        Createch Work is not responsible for the independent
+                        privacy practices or operational policies of external
+                        service providers.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>6. Cookies & Website Analytics</h3>
+                    <p>
+                        We may use cookies, analytics services, and related
+                        tracking technologies to improve website functionality,
+                        monitor performance, analyze traffic behavior, and
+                        enhance user experience. Users may disable cookies
+                        through browser settings where applicable.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>7. Intellectual Property & Project Materials</h3>
+                    <p>
+                        Project assets, branding elements, code structures,
+                        creative materials, and technical resources developed
+                        by Createch Work remain protected under applicable
+                        intellectual property principles unless otherwise
+                        agreed through written contractual arrangements.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>8. Policy Updates</h3>
+                    <p>
+                        Createch Work reserves the right to modify or update
+                        this Privacy Policy at any time to reflect operational,
+                        legal, or technological changes. Updated versions will
+                        become effective immediately upon publication on this page.
+                    </p>
+                </div>
+                <div class="policy-block">
+                    <h3>9. Contact Information</h3>
+                    <p>
+                        For questions regarding this Privacy Policy, data handling
+                        practices, or legal inquiries, please contact Createch Work
+                        through our official communication channels provided on
+                        the website.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- TERMS OF SERVICE PAGE -->
+<div id="terms" class="page">
+    <section class="privacy-policy terms-policy">
+        <div class="container">
+
+    <!-- HEADER -->
+    <div class="policy-header">
+
+        <span class="policy-badge">
+            Legal Agreement
+        </span>
+
+        <h1 class="policy-title">
+            Terms of Service
+        </h1>
+
+        <p class="policy-description">
+            These Terms of Service govern your access to and use of Createch Work
+            services, products, digital platforms, and technical solutions.
+            By engaging with our services, you acknowledge and agree to comply
+            with the terms, conditions, and policies outlined below.
+        </p>
+
+        <div class="policy-meta">
+            <span>Effective Date: May 2026</span>
+            <span>Createch Work</span>
+        </div>
+
+    </div>
+
+    <!-- TERMS CONTENT -->
+    <div class="policy-wrapper">
+
+        <div class="policy-block">
+
+            <h3>1. Acceptance of Terms</h3>
+
+            <p>
+                By accessing, browsing, or using Createch Work services, you
+                confirm that you have read, understood, and agreed to be bound
+                by these Terms of Service and all applicable laws, regulations,
+                and operational policies.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>2. Scope of Services</h3>
+
+            <p>
+                Createch Work provides technology and digital solutions including
+                website development, software systems, automation solutions,
+                branding, website maintenance memberships, SEO, ads management,
+                digital infrastructure, creative media services, consulting,
+                and related technical services.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>3. Client Responsibilities</h3>
+
+            <p>
+                Clients are responsible for providing accurate project
+                information, approvals, required credentials, content assets,
+                and timely communication necessary for effective project
+                execution and service delivery.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>4. Payments & Billing</h3>
+
+            <p>
+                All project fees, retainers, subscriptions, and service charges
+                must be paid according to mutually agreed payment terms.
+                Delayed or incomplete payments may result in project suspension,
+                restricted service access, or delayed delivery timelines.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>5. Intellectual Property Rights</h3>
+
+            <p>
+                Unless otherwise agreed through written contractual terms,
+                Createch Work retains ownership of proprietary systems,
+                development frameworks, reusable code structures,
+                methodologies, and internal technical assets utilized during
+                project creation and service delivery.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>6. Confidentiality</h3>
+
+            <p>
+                Createch Work respects the confidentiality of client information,
+                project materials, and business-sensitive data. Reasonable
+                measures are implemented to maintain confidentiality during and
+                after project engagement unless disclosure is required by law.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>7. Third-Party Platforms & Services</h3>
+
+            <p>
+                Certain services may involve third-party providers including
+                hosting platforms, APIs, payment gateways, cloud infrastructure,
+                analytics tools, or communication services. Createch Work shall
+                not be held responsible for operational interruptions,
+                limitations, or failures originating from third-party systems.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>8. Limitation of Liability</h3>
+
+            <p>
+                Createch Work shall not be liable for indirect, incidental,
+                consequential, or special damages including data loss,
+                business interruption, revenue loss, cybersecurity incidents,
+                or third-party failures arising from the use of our services,
+                platforms, or technical solutions.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>9. Service Availability & Modifications</h3>
+
+            <p>
+                We reserve the right to modify, suspend, discontinue, or
+                update any service, feature, pricing structure, or operational
+                process at any time without prior notice where necessary for
+                business, technical, security, or operational reasons.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>10. Termination of Services</h3>
+
+            <p>
+                Createch Work reserves the right to suspend or terminate
+                services in cases involving policy violations, abusive conduct,
+                fraudulent activity, illegal usage, non-payment, or actions
+                that negatively impact operational integrity or security.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>11. Changes to Terms</h3>
+
+            <p>
+                These Terms of Service may be revised periodically to reflect
+                operational, legal, or technological changes. Continued use of
+                Createch Work services following such updates constitutes
+                acceptance of the revised Terms.
+            </p>
+
+        </div>
+
+        <div class="policy-block">
+
+            <h3>12. Contact Information</h3>
+
+            <p>
+                For questions regarding these Terms of Service, legal matters,
+                or service-related policies, please contact Createch Work through
+                the official communication channels available on our website.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+    </section>
+</div>
+
+<div id="cookies" class="page">
+
+    <section class="privacy-policy">
+
+        <div class="container">
+
+            <div class="policy-header">
+
+                <span class="policy-badge">
+                    Website Policy
+                </span>
+
+                <h1 class="policy-title">
+                    Cookie Policy
+                </h1>
+
+                <p class="policy-description">
+                    This Cookie Policy explains how Createch Work uses cookies
+                    and similar technologies to improve website functionality,
+                    analyze traffic, and enhance user experience.
+                </p>
+
+            </div>
+
+            <div class="policy-wrapper">
+
+                <div class="policy-block">
+
+                    <h3>1. What Are Cookies?</h3>
+
+                    <p>
+                        Cookies are small text files stored on your device
+                        when you visit a website. They help websites function
+                        efficiently and improve browsing experiences.
+                    </p>
+
+                </div>
+
+                <div class="policy-block">
+
+                    <h3>2. How We Use Cookies</h3>
+
+                    <p>
+                        Createch Work may use cookies to analyze website
+                        performance, remember user preferences, improve
+                        functionality, and optimize overall user experience.
+                    </p>
+
+                </div>
+
+                <div class="policy-block">
+
+                    <h3>3. Third-Party Services</h3>
+
+                    <p>
+                        Certain third-party services such as analytics tools
+                        may place cookies on your device for performance
+                        tracking and website insights.
+                    </p>
+
+                </div>
+
+                <div class="policy-block">
+
+                    <h3>4. Managing Cookies</h3>
+
+                    <p>
+                        Users may control or disable cookies through browser
+                        settings. Disabling certain cookies may affect website
+                        functionality and user experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+    <!-- FOOTER-->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Createch Work</h4>
+                    <p>Owned by <strong>Himanshu Prajapati</strong>.</p>
+                    <p>Helping businesses grow through modern websites, maintenance memberships, branding, SEO, ads, network setup, CCTV security, and creative digital solutions.</p>
+                    <!-- Social Links (Optional) -->
+                    <!-- <div class="social-links">
+                        <a href="https://facebook.com" class="social-link" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" class="social-link" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://linkedin.com" class="social-link" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com" class="social-link" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div> --> 
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <a href="#" onclick="navigateTo('services'); return false;">Web Design</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">Web Development</a>
+                    <a href="#" onclick="navigateToSection('services', 'memberships'); return false;">Membership Plans</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">Logo Design</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">SEO Services</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">Ads Management</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">CCTV Installation</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">Video Editing</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <a href="#" onclick="navigateTo('about'); return false;">About Us</a>
+                    <a href="#" onclick="navigateTo('services'); return false;">Services</a>
+                    <a href="#" onclick="navigateTo('workspace'); return false;">Technology</a>
+                    <a href="#" onclick="navigateTo('contact'); return false;">Contact</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <a href="#" onclick="navigateTo('privacy'); return false;">Privacy Policy</a>
+                    <a href="#" onclick="navigateTo('terms'); return false;">Terms of Service</a>
+                    <a href="#" onclick="navigateTo('cookies'); return false;">Cookie Policy</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Createch Work. All rights reserved. Designed & Developed with <span style="color: var(--neon-pink);">&hearts;</span> by Createch Work <br>| Owned by Himanshu Prajapati |</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
